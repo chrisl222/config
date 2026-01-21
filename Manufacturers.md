@@ -127,6 +127,7 @@ This is the official list of manufacturer ids (`manufacturer_id` in the target c
 |SPRO|Seriously Pro Racing (SP Racing)|http://seriouslypro.com/|
 |SQRE|SEQURE|https://sequremall.com|
 |SSAK|Dezhou Yingfei Intelligent Technology Co., Ltd||
+|SSYS|Standard Systems|https://www.standardsystems.tech/|
 |STBE|StingBee|https://stingbee.com.ua|
 |STMI|ST Microelectronics (MCU evaluation boards)|https://www.st.com/content/st_com/en.html|
 |SU25|Sub250|https://sub250.com/|
